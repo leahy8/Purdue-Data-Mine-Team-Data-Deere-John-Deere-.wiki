@@ -6,7 +6,6 @@ In order to use the NOAA API, a token must be sent along in the request. This is
   
  ### Setting up the token
 To send any request, the token must be specified in the `Headers` tab. To do this, navigate to the `Headers` tab and then create a new key value pair. The key is "`token`" and the value is your individual token. An example looks like below
-https://www.ncdc.noaa.gov/cdo-web/api/v2/stations
 
 | Key        | Value           |
 | ------------- |:-------------:|
