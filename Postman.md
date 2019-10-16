@@ -73,6 +73,4 @@ If the request fails or returns an empty table (`{}`), **read the error code**.
 * `https://www.ncdc.noaa.gov/cdo-web/api/v2/stations?locationid=FIPS:26&limit=1000&enddate=2011-01-01&startdate=2002-01-01` -> Get 1000 stations in Michigan between 2002 and 2011
 * `https://www.ncdc.noaa.gov/cdo-web/api/v2/datasets?stationid=GHCND:USC00202631` -> Get information on a station in Essexville, MI
 * `https://www.ncdc.noaa.gov/cdo-web/api/v2/data?stationid=GHCND:USC00202631&datasetid=GSOY&startdate=2002-01-01&enddate=2011-01-31&limit=1000` -> Get yearly summaries from the station in Essexville, MI 
-
-<br><br><br>
-Ben Schwartz
+* `https://www.ncdc.noaa.gov/cdo-web/api/v2/data?stationid=GHCND:USC00202631&datasetid=GHCND&startdate=2010-01-01&enddate=2010-12-31` -> Get daily summaries from the station is Essexville, MI
